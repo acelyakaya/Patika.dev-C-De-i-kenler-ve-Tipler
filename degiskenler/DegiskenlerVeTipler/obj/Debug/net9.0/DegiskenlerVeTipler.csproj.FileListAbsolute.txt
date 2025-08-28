@@ -1,0 +1,14 @@
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\bin\Debug\net9.0\DegiskenlerVeTipler.exe
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\bin\Debug\net9.0\DegiskenlerVeTipler.deps.json
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\bin\Debug\net9.0\DegiskenlerVeTipler.runtimeconfig.json
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\bin\Debug\net9.0\DegiskenlerVeTipler.dll
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\bin\Debug\net9.0\DegiskenlerVeTipler.pdb
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.AssemblyInfoInputs.cache
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.AssemblyInfo.cs
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.csproj.CoreCompileInputs.cache
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.dll
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\refint\DegiskenlerVeTipler.dll
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.pdb
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\DegiskenlerVeTipler.genruntimeconfig.cache
+C:\Users\ACEPC\Desktop\C# Projeler\degiskenler\DegiskenlerVeTipler\obj\Debug\net9.0\ref\DegiskenlerVeTipler.dll
